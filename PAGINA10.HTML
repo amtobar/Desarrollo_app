@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Arquitecturas Web</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body style="background-color:###fbecf9;">
+
+    <!-- Estilos en botones -->
+    <style>
+        body {
+            background-color: #f6d8f2;
+        }
+
+        .accordion-button {
+            background-color: #f8ebf5;
+            color: black;
+            transition: background-color 0.3s ease;
+        }
+
+        /* cambiar de color al mover el cursor*/
+        .accordion-button:hover {
+            background-color: #d164bc;
+            color: black;
+        }
+
+        /* Botón abierto mantiene blanco al pasar cursor */
+        .accordion-button:not(.collapsed):hover {
+            background-color: white !important;
+        }
+
+       
+        }
+    </style>
+
+<div class="container mt-5">
+    <h3 class="text-center strong mb-4"style="color:#a0367e;font-family: 'Luckiest Guy"><strong>ARQUITECTURAS WEB</strong></h3><img src="Imagenes/Salto.gif" width="300" heigth="300"><img src="Imagenes/Baila.gif" width="200" heigth="300">
+
+
+    <div class="accordion" id="accordionArquitecturas">
+
+        <!-- MONOLITICA -->
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#monolitica"
+                        aria-expanded="true">
+                   <strong> Monolítica</strong>
+                </button>
+            </h2>
+            <div id="monolitica"
+                 class="accordion-collapse collapse collapse"
+                 data-bs-parent="#accordionArquitecturas">
+                <div class="accordion-body">
+                    <p>
+                        La arquitectura monolítica agrupa todos los componentes 
+                        (interfaz de usuario, lógica de negocio y acceso a datos) 
+                        en una única base de código y unidad desplegable.
+                    </p>
+                    <img src="Imagenes/micro.jpg" width="200" height="200">
+                </div>
+            </div>
+        </div>
+
+        <!-- MICROSERVICIOS -->
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#microservicios"
+                        aria-expanded="false">
+                  <strong> Microservicios</strong>
+                </button>
+            </h2>
+            <div id="microservicios"
+                 class="accordion-collapse collapse"
+                 data-bs-parent="#accordionArquitecturas">
+                <div class="accordion-body">
+                    <p>
+                        La arquitectura de microservicios descompone aplicaciones 
+                        en servicios pequeños, independientes y especializados 
+                        comunicados mediante APIs.
+                    </p>
+                    <img src="Imagenes/mono.jpg" width="200" height="200">
+                </div>
+            </div>
+        </div>
+
+
+ <!-- SIN SERVICIO-->
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#sinservicios"
+                        aria-expanded="true">
+                    <strong>Sin Servicio (serverless)</strong>
+                </button>
+            </h2>
+            <div id="sinservicios"
+                 class="accordion-collapse collapse collapse"
+                 data-bs-parent="#accordionArquitecturas">
+                <div class="accordion-body">
+                    <p>
+                       permite ejecutar funciones en la nube sin necesidad de gestionar servidores directamente, optimizando costos y mantenimiento.
+                    </p>
+                    <img src="Imagenes/Serverless.jpg" width="200" height="200">
+                </div>
+            </div>
+        </div>
+
+<!-- ARQUITECTURA DE TRES CAPAZ-->
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#trescapaz"
+                        aria-expanded="true">
+                    <strong>Arquitectura De Tres Capaz</strong>
+                </button>
+            </h2>
+            <div id="trescapaz"
+                 class="accordion-collapse collapse collapse"
+                 data-bs-parent="#accordionArquitecturas">
+                <div class="accordion-body">
+                    <p>
+                      organiza el sistema en capa de presentación, capa de lógica y capa de datos para mejorar la organización y el mantenimiento.
+                    </p>
+                    <img src="Imagenes/TresCapaz.jpg" width="200" height="200">
+                </div>
+            </div>
+        </div>
+
+<!-- MODELO VISTA CONTROLADOR-->
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#vistacontrolador"
+                        aria-expanded="true">
+                   <strong>Modelo Vista Controlador (MVC)</strong>
+                </button>
+            </h2>
+            <div id="vistacontrolador"
+                 class="accordion-collapse collapse collapse"
+                 data-bs-parent="#accordionArquitecturas">
+                <div class="accordion-body">
+                    <p>
+                      separa la aplicación en modelo, vista y controlador, favoreciendo un código más limpio y estructurado.
+                    </p>
+                    <img src="Imagenes/MVC.jpg" width="200" height="200">
+                </div>
+            </div>
+        </div>
+
+<!-- SINGLE PAGE APP-->
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#spa"
+                        aria-expanded="true">
+                  <strong>Single Page Application (SPA)</strong>
+                </button>
+            </h2>
+            <div id="spa"
+                 class="accordion-collapse collapse collapse"
+                 data-bs-parent="#accordionArquitecturas">
+                <div class="accordion-body">
+                    <p>
+                      separa la aplicación en modelo, vista y controlador, favoreciendo un código más limpio y estructurado.
+                    </p>
+                    <img src="Imagenes/spa.jpg" width="200" height="200">
+                </div>
+            </div>
+        </div>
+
+
+<!-- Arquitectura Basada en Servicios (SOA)-->
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#soa"
+                        aria-expanded="true">
+                  <strong>Arquitectura Basada en Servicios (SOA)</strong>
+                </button>
+            </h2>
+            <div id="soa"
+                 class="accordion-collapse collapse collapse"
+                 data-bs-parent="#accordionArquitecturas">
+                <div class="accordion-body">
+                    <p>
+                      separa la aplicación en modelo, vista y controlador, favoreciendo un código más limpio y estructurado.
+                    </p>
+                    <img src="Imagenes/soa.jpg" width="200" height="200">
+                </div>
+            </div>
+        </div>
+
+<!-- Arquitectura Orientada a Eventos-->
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#orientadaEventos"
+                        aria-expanded="true">
+                <strong> Arquitectura Orientada a Eventos</strong>
+                </button>
+
+            </h2>
+            <div id="orientadaEventos"
+                 class="accordion-collapse collapse collapse"
+                 data-bs-parent="#accordionArquitecturas">
+                <div class="accordion-body">
+                    <p>
+                    La arquitectura orientada a objetos se basa en organizar el sistema como un conjunto de objetos que contienen:
+
+                            Datos (atributos)
+                            Comportamiento (métodos)
+                    Todo se modela como entidades del mundo real.
+                    </p>
+                    <img src="Imagenes/soa.jpg" width="200" height="200">
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<button onclick="window.location.href='arqfronted.html'">
+    Arquitecturas Frontend
+</button>
+</body>
+</html>

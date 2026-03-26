@@ -1,0 +1,9 @@
+loaded_h_0(function(_){var window=this;
+_.tGg=_.z("qoNFJd",[_.oi,_.Ul,_.br]);
+_.v("qoNFJd");
+var uGg=new _.To(168006),vGg=function(){let a;a="<div"+_.J(_.hM())+_.Dh(new _.H(uGg),!1)+"></div>";return(0,_.Np)(a)};_.wGg=function(a,b){a.Aa.hasClass("sMVRZe")!==b&&(a.Aa.toggleClass("sMVRZe",b),a.oa?b?a.Ub.Aa(a.oa):a.Ub.Ba(a.oa):b&&(a.oa=a.Ld.Ef(()=>a.Gc.Jd(vGg),{Te:_.Rh(a.getRoot().el(),3)})))};_.xGg=class extends _.bs{static Sa(){return{Jc:{Gc:_.Lp},service:{Ec:_.Qu,Ud:_.Tu}}}constructor(a){super(a.Oa);this.oa=null;this.Ub=a.service.Ec;this.Ld=a.service.Ud;this.Gc=a.Jc.Gc;this.Aa=this.Ia("XTYNyb")}Oc(){this.trigger("AraVJf",{Pbb:_.gm(this.getRoot().getData("ved")),timestamp:Date.now()})}};
+_.xGg.prototype.$wa$h5M12e=function(){return this.Oc};_.ds(_.tGg,_.xGg);
+
+_.w();
+});
+// Google Inc.

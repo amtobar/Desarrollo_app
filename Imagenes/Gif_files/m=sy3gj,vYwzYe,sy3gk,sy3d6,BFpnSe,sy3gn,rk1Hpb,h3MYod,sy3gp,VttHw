@@ -1,0 +1,33 @@
+loaded_h_0(function(_){var window=this;
+_.yGg=_.z("vYwzYe",[_.tGg,_.hr]);
+_.v("vYwzYe");
+var zGg,AGg;
+zGg={p$e:0,ikf:1,Zdf:2,Qdf:3,Ydf:4,gkf:5,hkf:34,A1e:6,u1e:7,cef:8,n1e:9,Ldf:10,bkf:11,Sdf:12,Tdf:42,l1e:13,eef:14,def:15,Ndf:16,Mdf:17,nhf:18,ohf:19,shf:20,uhf:21,p1e:22,q1e:23,xhf:24,vhf:25,qhf:26,mhf:27,Ihf:28,KJf:29,B1e:30,v1e:31,whf:32,Ahf:33,w1e:35,y1e:36,x1e:37,z1e:38,yhf:39,zhf:40,Bhf:41,rhf:43,C1e:44,OJf:45,r1e:46,VZe:47,W0e:48,d1e:49,Z0e:50,a1e:51,f1e:52,X0e:53,Odf:54,jRd:55,thf:59,Rdf:56,bef:57,OWe:58,TIf:60,YVe:61,OLd:62,s1e:63,t1e:64,Pdf:65,aef:66,IJf:67,c1e:68,b1e:69,Y0e:70,qjf:71,wbf:72,
+aqf:73,QVe:74,e1e:75,g1e:76,o1e:77,uJf:78,k1e:79,h1e:80,j1e:81,i1e:82};AGg=async function(a,b){var c=(0,_.Sf)(),d=c();c=c(1);try{const e=c(await d(a.getModel(_.P2a)));c(await d(e.qWa({kind:"lens-button-click",entryPoint:a.entryPoint,Pbb:b.Pbb,aOc:a.aOc,O_:b.timestamp})))}finally{d()}};
+_.BGg=class extends _.bs{static Sa(){return{controller:{button:{jsname:"LgbsSe",ctor:_.xGg}},service:{focus:_.Xv}}}constructor(a){super(a.Oa);this.Aa=a.controller.button;this.xf=a.service.focus;this.oa=this.Ia("LgbsSe").children();let b,c;this.Ea=((c=(b=this.oa.find("span").Za())==null?void 0:b.scrollWidth)!=null?c:0)+24+12;this.entryPoint=this.getData("lbEp").Ug(zGg,3);let d;this.aOc=(d=_.jm(this.getData("lbIctx")))!=null?d:void 0}Ba(a){AGg(this,a.data)}Da(){this.getRoot().hide()}Ca(){this.getRoot().show();
+_.Sv(this.xf,this.getRoot(),this.Ia("LgbsSe"))}};_.BGg.prototype.$wa$nXmKtb=function(){return this.Ca};_.BGg.prototype.$wa$SqOmTe=function(){return this.Da};_.BGg.prototype.$wa$s8dgVb=function(){return this.Ba};_.ds(_.yGg,_.BGg);
+_.w();
+_.CGg=_.z("BFpnSe",[_.yGg]);
+_.sQ=_.z("uIBu0d",[_.X2a,_.Z2a,_.ir]);
+_.v("BFpnSe");
+var DGg=async function(a){var b=(0,_.Sf)(),c=b();b=b(1);try{const e=b(await c(a.Da)),f=a.oa.oa&&!e.oa();var d=a.Ea;d.oa.setStyle({width:`${f?d.Ea:24}px`});_.wGg(d.Aa,f)}finally{c()}},EGg=class extends _.bs{static Sa(){return{kd:{Zyb:{jsname:"eFuUBd",ctor:_.BGg}},Ys:{abb:_.Xng}}}constructor(a){super(a.Oa);let b;this.Ea=(b=a.kd.Zyb)!=null?b:void 0;let c;this.oa=(c=a.Ys.abb)!=null?c:void 0;let d;this.Da=(d=this.oa)==null?void 0:d.Da.promise.then(e=>this.getModel(_.sQ,e))}Ba(){DGg(this);return!0}Ca(){DGg(this);
+return!0}Aa(){DGg(this)}};EGg.prototype.$wa$K9M4o=function(){return this.Aa};EGg.prototype.$wa$cPJQ9e=function(){return this.Ca};EGg.prototype.$wa$u5pWpd=function(){return this.Ba};_.ds(_.CGg,EGg);
+_.w();
+_.PGg=_.z("rk1Hpb",[_.NGg,_.Qq]);
+_.v("rk1Hpb");
+var QGg;QGg={name:"irc"};
+_.RGg=class extends _.ho{static Sa(){return{service:{config:_.OGg,cache:_.Jw}}}constructor(a){super();this.sessionStorage=a.service.cache.get("s",QGg);this.localStorage=a.service.cache.get("l",QGg);this.oa=a.service.config}recordImpression(a,b){b=a.lQe({jCd:a.MXb?this.sessionStorage.get(a.MXb):void 0,AWa:a.jzb?this.localStorage.get(a.jzb):void 0},b);a.MXb&&this.sessionStorage.set(a.MXb,b.jCd);a.jzb&&this.localStorage.set(a.jzb,b.AWa)}JW(a){let b;return((b=a.Oia)==null?0:b.call(a,this.oa))?!0:a.EN({AWa:a.jzb?
+this.localStorage.get(a.jzb):void 0,jCd:a.MXb?this.sessionStorage.get(a.MXb):void 0},this.oa)}};_.bg(_.PGg,_.RGg);
+_.w();
+_.v("h3MYod");
+_.gtg=new _.Wf(_.d2a);
+_.w();
+_.SGg=_.z("VttHw",[_.Ul,_.PGg,_.d2a,_.sud]);
+_.v("VttHw");
+var TGg=function(a,b){a=new Date(a);b=new Date(b);return a.getDate()===b.getDate()&&a.getMonth()===b.getMonth()&&a.getFullYear()===b.getFullYear()},UGg=function(a,b,c){a=new Date(a);a.setDate(a.getDate()+c);return TGg(a.toString(),b)||a>new Date(b)},VGg=class{constructor(){this.jzb="ElV2eb"}Oia(){return!1}lQe(a,b){var c;a=(c=a.AWa)!=null?c:{};c={};const d=a[0];let e;const f=(e=b.AWa)==null?void 0:e[0];let g,h;c[2]=(h=(g=b.AWa)==null?void 0:g[2])!=null?h:a[2];if(!f||d&&TGg(f,d))c[0]=d,c[1]=a[1];else if(c[0]=
+f,d&&UGg(d,f,1)){let k;c[1]=((k=a[1])!=null?k:0)+1}else c[1]=1;return{AWa:c}}EN(a){var b;a=(b=a.AWa)!=null?b:{};b=(new Date).toString();if(a[0]){if(TGg(a[0],b))return!1;let c;if(((c=a[1])!=null?c:0)>=5&&UGg(a[0],b,60))return!1}return a[2]&&UGg(a[2],b,60)?!1:!0}};var WGg=class extends _.bs{static Sa(){return{service:{Ec:_.Qu,storage:_.RGg,window:_.gtg,Si:_.uud}}}constructor(a){super(a.Oa);this.Aa=null;this.Ba=new VGg;this.Ub=a.service.Ec;this.Ca=a.service.storage;this.Xx=a.service.Si;const b=()=>{this.oa(!1)};a.service.window.getDocument().addEventListener("viewerUpdated",b);this.addOnDisposeCallback(()=>{a.service.window.getDocument().removeEventListener("viewerUpdated",b)})}Ha(){const a=!this.Ca.JW(this.Ba);this.getRoot().hasClass("ZiwkRe")||a||(this.getRoot().removeClass("ptjlYb").addClass("ZiwkRe"),
+this.Ub.Aa(this.getRoot().el()),this.Ca.recordImpression(this.Ba,{AWa:{[0]:(new Date).toString()}}),this.Aa&&window.clearTimeout(this.Aa),this.Aa=window.setTimeout(()=>{this.Aa=null;this.oa(!0)},3300),this.Xx.oa("Seleccionaa una imagen para buscar en ella","polite"))}Ea(){this.oa(!1);this.Ca.recordImpression(this.Ba,{AWa:{[2]:(new Date).toString()}})}Da(){this.oa(!1)}oa(a){this.getRoot().hasClass("ZiwkRe")&&(this.Aa&&(window.clearTimeout(this.Aa),this.Aa=null),this.getRoot().removeClass("ZiwkRe"),
+a||this.getRoot().addClass("ptjlYb"),this.Ub.Ba(this.getRoot().el()))}};WGg.prototype.$wa$K9M4o=function(){return this.Da};WGg.prototype.$wa$u5pWpd=function(){return this.Ea};WGg.prototype.$wa$hASydf=function(){return this.Ha};_.ds(_.SGg,WGg);
+_.w();
+});
+// Google Inc.
